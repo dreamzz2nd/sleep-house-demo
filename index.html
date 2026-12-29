@@ -4,212 +4,347 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sleep House Cirebon — Minimalist Homestay &amp; Direct Booking</title>
-  <meta name="description" content="Demo website booking langsung Sleep House Cirebon. Pilihan homestay minimalis nyaman untuk keluarga & perjalanan bisnis di Kota Cirebon tanpa potongan komisi OTA." />
+  <meta name="description" content="Demo website booking langsung Sleep House Cirebon, Perumahan Sutan Raja Katiasa Residence Blok C2, Kalijaga, Harjamukti, Kota Cirebon. Pesan langsung via WhatsApp tanpa potongan komisi OTA." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Fixed non-closeable demo bar -->
+  <!-- Fixed Non-Closeable Demo Notice -->
   <div class="demo-bar" id="demoBar">
-    <span><strong>Konsep Demo Website</strong> untuk Sleep House Cirebon — Foto, daftar unit &amp; tarif bersifat ilustrasi (siap disesuaikan dengan data asli).</span>
+    <span><strong>Konsep Demo Website</strong> untuk Sleep House Cirebon — Foto, daftar unit &amp; tarif bersifat ilustrasi.</span>
   </div>
 
-  <!-- Navbar -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#beranda" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span><strong>Sleep House</strong> <small>Cirebon</small></span>
-      </a>
-      <nav class="nav-links" id="navLinks">
-        <a href="#keunggulan">Keunggulan</a>
-        <a href="#unit">Pilihan Unit</a>
-        <a href="#lokasi">Lokasi</a>
-        <a href="#booking" class="btn btn-primary btn-sm">Cek Tanggal</a>
-      </nav>
-      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+  <!-- Minimal Floating Brand Header (no logo) -->
+  <header class="site-header" id="siteHeader">
+    <a href="#beranda" class="crest-brand" aria-label="Sleep House Cirebon">
+      <span class="crest-wordmark">SLEEP HOUSE</span>
+      <span class="crest-sub">CIREBON</span>
+    </a>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero" id="beranda">
-      <div class="hero-bg" style="background-image: url('assets/hero.jpg');" role="img" aria-label="Interior minimalis Sleep House Cirebon"></div>
-      <div class="hero-overlay"></div>
-      <div class="container hero-content">
-        <span class="pill">Harjamukti &amp; Klayan • Kota Cirebon</span>
-        <h1>Homestay Minimalis Nyaman Seperti di Rumah Sendiri</h1>
-        <p class="hero-lead">
-          Lebih rapi dari Linktree dan lebih hemat dari OTA. Pilih unit Sleep House Cirebon favoritmu dan <strong>booking langsung via WhatsApp tanpa biaya admin aplikasi</strong>.
+    <!-- FULL-BLEED HERO SLIDER -->
+    <section class="hero" id="beranda" aria-label="Sorotan Sleep House Cirebon">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide is-active" style="background-image: url('assets/hero.jpg');" data-caption="SLEEP HOUSE CIREBON" data-title="Your Calm Stay"></div>
+        <div class="hero-slide" style="background-image: url('assets/unit-room.jpg');" data-caption="MID TOWN &amp; KLAYAN 2BR" data-title="Minimalist Comfort"></div>
+        <div class="hero-slide" style="background-image: url('assets/hero.jpg'); background-position: 80% center;" data-caption="DIRECT BOOKING • NO OTA FEE" data-title="Feel Right at Home"></div>
+      </div>
+
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Slide sebelumnya">
+        <span></span>
+      </button>
+      <button type="button" class="hero-arrow next" id="heroNext" aria-label="Slide berikutnya">
+        <span></span>
+      </button>
+
+      <div class="hero-center">
+        <h1 class="hero-title" id="heroTitle">Your Calm<br />Stay</h1>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="scroll-dots" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </div>
+        <p class="hero-meta">
+          <strong id="heroCounter">1 / 3</strong>
+          <span class="sep"></span>
+          <span id="heroCaption">SLEEP HOUSE CIREBON</span>
         </p>
-        <div class="hero-actions">
-          <a href="#booking" class="btn btn-sage">Booking Langsung WA</a>
-          <a href="#unit" class="btn btn-ghost">Lihat Unit Kami</a>
+      </div>
+    </section>
+
+    <!-- 2x2 FULL-BLEED EDITORIAL PHOTO GRID -->
+    <section class="mosaic-grid" id="kamar" aria-label="Pilihan Unit &amp; Suasana">
+      <!-- Tile 1: Mid Town -->
+      <article class="mosaic-tile select-room" data-room="SleepHouse Mid Town" data-price="450000" tabindex="0" role="button" aria-label="Pilih SleepHouse Mid Town">
+        <div class="tile-bg" style="background-image: url('assets/hero.jpg'); background-position: 40% center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group">
+              <span class="tile-kicker">SLEEP HOUSE</span>
+              <h2>MID TOWN</h2>
+            </div>
+            <p class="tile-subtitle">5 Menit dari<br />Gua Sunyaragi</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">
+              Homestay minimalis tematik di lokasi strategis Harjamukti. Nyaman untuk liburan keluarga atau perjalanan dinas mulai Rp 450.000/malam.
+            </p>
+            <span class="tile-circle-btn" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tile 2: Klayan 2BR -->
+      <article class="mosaic-tile select-room" data-room="SleepHouse Klayan 2BR" data-price="550000" tabindex="0" role="button" aria-label="Pilih SleepHouse Klayan 2BR">
+        <div class="tile-bg" style="background-image: url('assets/unit-room.jpg'); background-position: center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group">
+              <span class="tile-kicker">SLEEP HOUSE</span>
+              <h2>KLAYAN 2BR</h2>
+            </div>
+            <p class="tile-subtitle">2 Kamar Tidur<br />Privat &amp; Tenang</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">
+              Unit 2 kamar tidur lengkap dengan ruang santai &amp; dapur. Cocok untuk keluarga atau rombongan kerja mulai Rp 550.000/malam tanpa komisi OTA.
+            </p>
+            <span class="tile-circle-btn" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tile 3: Direct Booking Benefit -->
+      <article class="mosaic-tile scroll-to-section" data-target="reservasi" tabindex="0" role="button" aria-label="Booking Langsung Tanpa Komisi OTA">
+        <div class="tile-bg" style="background-image: url('assets/unit-room.jpg'); background-position: 80% 70%;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group">
+              <span class="tile-kicker">DIRECT BOOKING</span>
+              <h2>NO OTA FEE</h2>
+            </div>
+            <p class="tile-subtitle">Hemat Biaya<br />Komisi Aplikasi</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">
+              Pesan langsung ke WhatsApp resmi pengelola tanpa potongan Airbnb/Agoda/Tiket.com. Konfirmasi cepat dan lebih fleksibel.
+            </p>
+            <span class="tile-circle-btn" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Tile 4: Multi-Unit Catalog -->
+      <article class="mosaic-tile scroll-to-section" data-target="lokasi" tabindex="0" role="button" aria-label="Lihat Lokasi Sleep House Cirebon">
+        <div class="tile-bg" style="background-image: url('assets/hero.jpg'); background-position: 75% center;"></div>
+        <div class="tile-scrim"></div>
+        <div class="tile-inner">
+          <div class="tile-head">
+            <div class="tile-title-group">
+              <span class="tile-kicker">MULTI-UNIT</span>
+              <h2>LOCATION</h2>
+            </div>
+            <p class="tile-subtitle">Strategis di<br />Kota Cirebon</p>
+          </div>
+          <div class="tile-foot">
+            <p class="tile-desc">
+              Berlokasi di Perumahan Sutan Raja Katiasa Residence Blok C2, Kalijaga, Harjamukti — mudah dijangkau dari pusat kota dan stasiun.
+            </p>
+            <span class="tile-circle-btn" aria-hidden="true">
+              <svg viewBox="0 0 12 12" fill="currentColor"><path d="M4 2.5L8.5 6L4 9.5V2.5Z"/></svg>
+            </span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- OBSIDIAN BLACK EDITORIAL STORY GALLERY -->
+    <section class="philosophy" id="suasana" aria-label="Filosofi Sleep House Cirebon">
+      <figure class="float-img f-top-left" data-speed="0.06">
+        <img src="assets/hero.jpg" alt="Interior minimalis Sleep House" loading="lazy" />
+      </figure>
+      <figure class="float-img f-top-right" data-speed="-0.05">
+        <img src="assets/unit-room.jpg" alt="Kamar tidur modern bersih" loading="lazy" />
+      </figure>
+      <figure class="float-img f-mid-left" data-speed="0.04">
+        <img src="assets/unit-room.jpg" alt="Suasana hangat pagi hari" loading="lazy" style="object-position: left center;" />
+      </figure>
+      <figure class="float-img f-mid-right" data-speed="-0.06">
+        <img src="assets/hero.jpg" alt="Ruang santai homestay Cirebon" loading="lazy" style="object-position: 80% 70%;" />
+      </figure>
+      <figure class="float-img f-bot-left" data-speed="0.05">
+        <img src="assets/hero.jpg" alt="Sentuhan kayu minimalis" loading="lazy" style="object-position: left bottom;" />
+      </figure>
+      <figure class="float-img f-bot-right" data-speed="-0.04">
+        <img src="assets/unit-room.jpg" alt="Detail kamar tenang" loading="lazy" style="object-position: right top;" />
+      </figure>
+
+      <div class="philosophy-content">
+        <span class="dot-mark" aria-hidden="true"></span>
+        <p>
+          Dirancang dalam kesederhanaan yang hangat dan bersih,<br />
+          Sleep House Cirebon menghadirkan ruang istirahat yang benar-benar tenang.
+        </p>
+        <p>
+          Dengan pilihan unit di Mid Town maupun Klayan 2BR,<br />
+          setiap sudutnya disiapkan untuk keluarga dan perjalanan bisnis<br />
+          yang menginginkan kenyamanan selayaknya rumah sendiri<br />
+          di lokasi strategis Kota Cirebon.
+        </p>
+        <p>
+          Lebih rapi dari sekadar tautan Linktree,<br />
+          lebih hemat dari komisi aplikasi pihak ketiga.<br />
+          Pesan langsung ke pengelola resmi<br />
+          dan nikmati konfirmasi cepat via WhatsApp.
+        </p>
+        <div class="dot-row" aria-hidden="true">
+          <span></span><span></span>
         </div>
       </div>
     </section>
 
-    <!-- Benefits -->
-    <section class="section section-sand" id="keunggulan">
+    <!-- DARK LUXURY DIRECT BOOKING SECTION -->
+    <section class="booking-section" id="reservasi">
       <div class="container">
         <div class="section-head center">
-          <span class="kicker">Booking Langsung Lebih Untung</span>
-          <h2>Kenapa Pesan Langsung di Website Ini?</h2>
-        </div>
-        <div class="grid-3">
-          <article class="card">
-            <div class="badge">Rp</div>
-            <h3>Bebas Komisi OTA</h3>
-            <p>Hemat potongan biaya aplikasi (Airbnb/Agoda/Tiket.com) untuk tamu yang memesan langsung.</p>
-          </article>
-          <article class="card">
-            <div class="badge">24</div>
-            <h3>Info Unit Multi-Cabang Rapi</h3>
-            <p>Semua unit Sleep House tampil lengkap dalam satu katalog dengan foto, kapasitas &amp; lokasi jelas.</p>
-          </article>
-          <article class="card">
-            <div class="badge">WA</div>
-            <h3>Konfirmasi Instan</h3>
-            <p>Pilih tanggal check-in/out dan langsung terhubung ke WhatsApp resmi pengelola tanpa ribet.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Units -->
-    <section class="section" id="unit">
-      <div class="container">
-        <div class="section-head">
-          <span class="kicker">Pilihan Properti</span>
-          <h2>Unit Minimalis Sleep House Cirebon</h2>
-          <p><em>Catatan demo: tarif &amp; spesifikasi di bawah adalah ilustrasi dan siap disesuaikan dengan data asli.</em></p>
+          <span class="kicker">Direct Reservation</span>
+          <h2>Pesan Langsung Tanpa Komisi</h2>
+          <p>Isi rencana menginap Anda. Ringkasan otomatis akan dikirimkan langsung ke WhatsApp resmi Sleep House Cirebon.</p>
         </div>
 
-        <div class="grid-2">
-          <article class="unit-card">
-            <div class="unit-img">
-              <img src="assets/hero.jpg" alt="SleepHouse Mid Town Cirebon" loading="lazy" />
-              <span class="tag">5 Menit dari Gua Sunyaragi</span>
-            </div>
-            <div class="unit-body">
-              <h3>SleepHouse Mid Town</h3>
-              <p class="meta">Harjamukti • Keluarga / Bisnis • AC, Wi-Fi, Parkir</p>
-              <p>Homestay minimalis tematik di lokasi strategis dekat pusat kota dan Gua Sunyaragi, cocok untuk liburan keluarga maupun perjalanan dinas.</p>
-              <div class="unit-foot">
-                <div>
-                  <small>Ilustrasi mulai</small>
-                  <strong>Rp 450.000<span>/malam</span></strong>
-                </div>
-                <button type="button" class="btn btn-outline btn-sm select-unit" data-unit="SleepHouse Mid Town" data-price="450000">Pilih Unit</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="unit-card">
-            <div class="unit-img">
-              <img src="assets/unit-room.jpg" alt="SleepHouse Klayan 2BR Cirebon" loading="lazy" />
-              <span class="tag">2 Kamar Tidur</span>
-            </div>
-            <div class="unit-body">
-              <h3>SleepHouse Klayan 2BR</h3>
-              <p class="meta">Klayan • 2 Kamar Tidur • Dapur &amp; Ruang Tamu</p>
-              <p>Unit 2 kamar tidur yang bersih dan tenang, ideal untuk keluarga kecil atau rombongan kerja yang membutuhkan privasi lebih.</p>
-              <div class="unit-foot">
-                <div>
-                  <small>Ilustrasi mulai</small>
-                  <strong>Rp 550.000<span>/malam</span></strong>
-                </div>
-                <button type="button" class="btn btn-primary btn-sm select-unit" data-unit="SleepHouse Klayan 2BR" data-price="550000">Pilih Unit</button>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Booking Form -->
-    <section class="section section-sand" id="booking">
-      <div class="container">
         <div class="booking-shell">
-          <div class="booking-side">
-            <span class="kicker light">Reservasi Langsung</span>
-            <h2>Cek Ketersediaan Unit via WhatsApp</h2>
-            <p>Pilih unit &amp; tanggal menginapmu. Ringkasan otomatis akan siap dikirim ke WhatsApp resmi Sleep House Cirebon.</p>
-
-            <div class="sum-box">
-              <div class="sum-row"><span>Unit Pilihan</span><strong id="sumUnit">SleepHouse Mid Town</strong></div>
-              <div class="sum-row"><span>Durasi</span><strong id="sumNights">1 malam</strong></div>
-              <div class="sum-divider"></div>
-              <div class="sum-row total"><span>Estimasi Total</span><strong id="sumTotal">Rp 450.000</strong></div>
-              <p class="saving" id="sumSaving">Estimasi hemat ±Rp 79.412 dibanding tarif OTA (ilustrasi 15%)</p>
+          <div class="booking-summary">
+            <span class="summary-kicker">Ringkasan Estimasi</span>
+            <div class="summary-row">
+              <span>Unit Pilihan</span>
+              <strong id="sumRoom">SleepHouse Mid Town</strong>
             </div>
+            <div class="summary-row">
+              <span>Durasi Menginap</span>
+              <strong id="sumNights">1 malam</strong>
+            </div>
+            <div class="summary-row">
+              <span>Jumlah Unit</span>
+              <strong id="sumRooms">1 unit</strong>
+            </div>
+            <div class="summary-divider"></div>
+            <div class="summary-row total">
+              <span>Estimasi Total</span>
+              <strong id="sumTotal">Rp 450.000</strong>
+            </div>
+            <p class="saving-hint" id="sumSaving">Estimasi hemat ±Rp 79.412 dibanding tarif OTA (ilustrasi 15%)</p>
+            <p class="demo-disclaimer">*Daftar unit dan tarif pada demo ini bersifat ilustrasi dan siap disesuaikan dengan data asli properti.</p>
           </div>
 
           <form class="booking-form" id="bookingForm">
-            <label>
-              Pilih Unit
-              <select id="unitSelect">
-                <option value="SleepHouse Mid Town" data-price="450000" selected>SleepHouse Mid Town — Rp 450.000/malam</option>
-                <option value="SleepHouse Klayan 2BR" data-price="550000">SleepHouse Klayan 2BR — Rp 550.000/malam</option>
-              </select>
-            </label>
-            <div class="two">
-              <label>Check-in <input type="date" id="checkIn" required /></label>
-              <label>Check-out <input type="date" id="checkOut" required /></label>
+            <div class="form-row">
+              <label>
+                Pilih Unit
+                <select id="roomSelect" name="room">
+                  <option value="SleepHouse Mid Town" data-price="450000" selected>SleepHouse Mid Town — Rp 450.000/malam</option>
+                  <option value="SleepHouse Klayan 2BR" data-price="550000">SleepHouse Klayan 2BR — Rp 550.000/malam</option>
+                </select>
+              </label>
             </div>
-            <div class="two">
-              <label>Jumlah Tamu <input type="number" id="guestCount" min="1" max="12" value="4" required /></label>
-              <label>Nama Lengkap <input type="text" id="guestName" placeholder="Contoh: Rina Wijaya" required /></label>
+
+            <div class="form-row two">
+              <label>
+                Check-in
+                <input type="date" id="checkIn" name="checkIn" required />
+              </label>
+              <label>
+                Check-out
+                <input type="date" id="checkOut" name="checkOut" required />
+              </label>
             </div>
-            <label>
-              Catatan (Opsional)
-              <textarea id="notes" rows="2" placeholder="Contoh: Estimasi tiba jam 16.00..."></textarea>
-            </label>
-            <button type="submit" class="btn btn-primary btn-block">Kirim Reservasi ke WhatsApp</button>
-            <p class="footnote">Terhubung ke WA publik Sleep House Cirebon: <strong>0878-2995-0470</strong></p>
+
+            <div class="form-row two">
+              <label>
+                Jumlah Unit
+                <input type="number" id="roomCount" name="roomCount" min="1" max="5" value="1" required />
+              </label>
+              <label>
+                Jumlah Tamu
+                <input type="number" id="guestCount" name="guestCount" min="1" max="15" value="4" required />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Nama Lengkap
+                <input type="text" id="guestName" name="guestName" placeholder="Contoh: Rina Wijaya" required />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Catatan Tambahan (Opsional)
+                <textarea id="notes" name="notes" rows="2" placeholder="Contoh: Estimasi tiba pukul 16.00..."></textarea>
+              </label>
+            </div>
+
+            <button type="submit" class="btn-luxury">Kirim Reservasi ke WhatsApp</button>
+            <p class="form-footnote">Menuju WhatsApp resmi <strong>0878-2995-0470</strong></p>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- Location -->
-    <section class="section" id="lokasi">
-      <div class="container split">
-        <div>
-          <span class="kicker">Lokasi &amp; Kontak</span>
-          <h2>Mudah Dijangkau di Kota Cirebon</h2>
+    <!-- LOCATION -->
+    <section class="location-section" id="lokasi">
+      <div class="container location-grid">
+        <div class="location-info">
+          <span class="kicker">Location &amp; Contact</span>
+          <h2>Harjamukti, Cirebon</h2>
           <p class="addr">Perumahan Sutan Raja Katiasa Residence Blok C2, Kalijaga, Kec. Harjamukti, Kota Cirebon, Jawa Barat</p>
-          <div class="contacts">
-            <a href="https://wa.me/6287829950470" target="_blank" rel="noopener" class="c-card">
-              <small>WhatsApp</small><strong>0878-2995-0470</strong>
+          <div class="contact-links">
+            <a href="https://wa.me/6287829950470" target="_blank" rel="noopener">
+              <small>WhatsApp</small>
+              <strong>0878-2995-0470</strong>
             </a>
-            <a href="https://www.instagram.com/sleephouse.crb/" target="_blank" rel="noopener" class="c-card">
-              <small>Instagram</small><strong>@sleephouse.crb</strong>
+            <a href="https://www.instagram.com/sleephouse.crb/" target="_blank" rel="noopener">
+              <small>Instagram Resmi</small>
+              <strong>@sleephouse.crb</strong>
             </a>
           </div>
-          <a href="https://maps.google.com/?q=Perumahan+Sutan+Raja+Katiasa+Residence+Cirebon" target="_blank" rel="noopener" class="btn btn-outline">Buka Google Maps</a>
+          <a href="https://maps.google.com/?q=Perumahan+Sutan+Raja+Katiasa+Residence+Cirebon" target="_blank" rel="noopener" class="btn-outline-lux">Buka di Google Maps</a>
         </div>
         <div class="map-wrap">
-          <iframe title="Peta Sleep House Cirebon" src="https://www.google.com/maps?q=Perumahan+Sutan+Raja+Katiasa+Residence+Cirebon&output=embed" loading="lazy"></iframe>
+          <iframe
+            title="Peta Lokasi Sleep House Cirebon"
+            src="https://www.google.com/maps?q=Perumahan+Sutan+Raja+Katiasa+Residence+Cirebon&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- MINIMAL BLACK FOOTER -->
   <footer class="footer">
-    <div class="container foot-inner">
-      <div><strong>Sleep House Cirebon</strong><p>Minimalist Homestay • Harjamukti &amp; Klayan, Kota Cirebon</p></div>
-      <small>Konsep demo website booking langsung — siap disesuaikan dengan foto &amp; tarif asli.</small>
+    <div class="footer-crest">
+      <span class="crest-wordmark">SLEEP HOUSE</span>
+      <span class="crest-sub">HOMESTAY CIREBON</span>
     </div>
+
+    <nav class="footer-nav" aria-label="Navigasi footer">
+      <a href="#beranda">Beranda</a>
+      <a href="#kamar">Pilihan Unit</a>
+      <a href="#suasana">Suasana</a>
+      <a href="#reservasi">Reservasi</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+
+    <div class="footer-social">
+      <a href="https://www.instagram.com/sleephouse.crb/" target="_blank" rel="noopener">instagram</a>
+      <a href="https://wa.me/6287829950470" target="_blank" rel="noopener">whatsapp</a>
+      <a href="https://maps.google.com/?q=Perumahan+Sutan+Raja+Katiasa+Residence+Cirebon" target="_blank" rel="noopener">google maps</a>
+    </div>
+
+    <p class="footer-copy">&copy; 2026 Sleep House Cirebon</p>
   </footer>
 
-  <a href="https://wa.me/6287829950470?text=Halo%20Sleep%20House%20Cirebon%2C%20saya%20ingin%20tanya%20ketersediaan%20unit." target="_blank" rel="noopener" class="wa-float">Chat WA</a>
+  <!-- Subtle Floating WhatsApp -->
+  <a href="https://wa.me/6287829950470?text=Halo%20Sleep%20House%20Cirebon%2C%20saya%20ingin%20tanya%20ketersediaan%20unit." target="_blank" rel="noopener" class="wa-float" aria-label="Chat WhatsApp">
+    Chat WA
+  </a>
 
   <script src="script.js"></script>
 </body>
 </html>
-
